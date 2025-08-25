@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="https://www.terraform.io/assets/images/logo-hashicorp-3f10732f.svg" alt="Terraform Logo" width="120"/>
-</p>
 
 <h1 align="center">Terraform AWS Infrastructure Project</h1>
 
